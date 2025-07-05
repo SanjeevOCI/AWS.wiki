@@ -190,7 +190,7 @@
 
 <img width="951" alt="Landing_Zone_93" src="https://github.com/user-attachments/assets/1bc4e939-1f97-4249-8fd4-b4570dc59530" />
 
-**Please follow the below steps to login to the Bastion EC2 Instance**
+``` **Please follow the below steps to login to the Bastion EC2 Instance**
 
 1. Convert the .pem file to .ppk using PuTTYgen
 
@@ -205,6 +205,8 @@ pscp -i "C:\Users\Sanjeev.Thakur\Documents\Keys\Bastion_Server.ppk" "C:\Users\Sa
 5. Once copied, update the permissiom of the .pem file to 600
 
 6. Now SSH to the Application EC2 Instance using the command --> ssh -i Bastion_Server.pem ubuntu@App-Instance-IP
+
+```
 
 <img width="506" alt="Landing_Zone_94" src="https://github.com/user-attachments/assets/52593b9e-57ed-4758-92ec-05a61b764abd" />
 
