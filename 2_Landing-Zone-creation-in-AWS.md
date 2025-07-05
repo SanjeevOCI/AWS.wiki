@@ -187,15 +187,36 @@
 
 <img width="877" alt="Landing_Zone_92" src="https://github.com/user-attachments/assets/ba46b51f-98ad-41e1-8ae2-da641bc10e9f" />
 
+
 <img width="951" alt="Landing_Zone_93" src="https://github.com/user-attachments/assets/1bc4e939-1f97-4249-8fd4-b4570dc59530" />
+
+**Please follow the below steps to login to the Bastion EC2 Instance**
+
+1. Convert the .pem file to .ppk using PuTTYgen
+
+2. In PuTTY under Connection → SSH → Auth, tick Allow agent forwarding. Also select .ppk file in Connection → SSH → Auth → credentials
+
+3. In Putty, Login to the Bastion EC2 Instance with the username - ubuntu (Use the name as per OS selected)
+
+4. Copy the .pem file from local to the /home/ubuntu/ diretory in Bastion EC2 Instance
+
+pscp -i "C:\Users\Sanjeev.Thakur\Documents\Keys\Bastion_Server.ppk" "C:\Users\Sanjeev.Thakur\Documents\Keys\Bastion_Server.pem" ubuntu@13.53.190.103:/home/ubuntu/
+
+5. Once copied, update the permissiom of the .pem file to 600
+
+6. Now SSH to the Application EC2 Instance using the command --> ssh -i Bastion_Server.pem ubuntu@App-Instance-IP
 
 <img width="506" alt="Landing_Zone_94" src="https://github.com/user-attachments/assets/52593b9e-57ed-4758-92ec-05a61b764abd" />
 
+
 <img width="944" alt="Landing_Zone_95" src="https://github.com/user-attachments/assets/4224cbc2-b4a5-4c80-a8ef-4789f1432016" />
+
 
 <img width="308" alt="Landing_Zone_96" src="https://github.com/user-attachments/assets/3c6934eb-af4c-43c6-8188-adaf5f04f7f5" />
 
+
 <img width="513" alt="Landing_Zone_97" src="https://github.com/user-attachments/assets/70e94d83-92b7-474c-9078-d622a4a151cb" />
+
 
 <img width="601" alt="Landing_Zone_98" src="https://github.com/user-attachments/assets/76cef5b3-c1d4-4fe0-9a4d-196eb46395e6" />
 
